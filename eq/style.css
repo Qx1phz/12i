@@ -1,0 +1,22 @@
+.word {
+    color: #de612c;
+    font-family:'Courier New', Courier, monospace, ;
+    text-align: center;
+    padding: 20px;                     
+} 
+input[type="text"] {
+    color: #de612c;
+    
+    text-align: right;
+    padding: 10px;                     
+}
+#passwordInput, #usernameInput {
+    color: #de612c;
+    font-family:'Courier New', Courier, monospace, ;
+    text-align: right;
+    padding: 10px;                     
+}
+hr {
+    border: 1px solid #de612c;
+    margin: 20px 0;
+}
